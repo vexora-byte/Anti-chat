@@ -1,0 +1,21 @@
+name: VexoraAC
+version: 1.0.0
+main: com.vexora.ac.VexoraAC
+api-version: '1.21'
+author: VexoraNetwork
+description: Vexora Anti Cheat - hile koruma sistemi
+commands:
+  vac:
+    description: VexoraAC ana komutu
+    aliases: [anticheat]
+    usage: /vac <reload|alerts|info|reset|ban|unban|bans>
+permissions:
+  vexorac.admin:
+    description: VexoraAC yonetim komutlari
+    default: op
+  vexorac.alerts:
+    description: Hile uyarilarini gorur
+    default: op
+  vexorac.bypass:
+    description: Hile kontrollerinden muaf tutar
+    default: false
